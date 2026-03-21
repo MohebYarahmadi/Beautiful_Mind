@@ -12,6 +12,7 @@ config_version=5
 
 config/name="BeatifulMind"
 config/tags=PackedStringArray("jumpstarter")
+run/main_scene="uid://ckavoryruwfgu"
 config/features=PackedStringArray("4.5", "Mobile")
 config/icon="uid://dw04ghdmo7c5p"
 
