@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d4mchinm0sdtc"
-path="res://.godot/imported/stoot_barfield_pullstring_doll.png-de11d19b491ee494965b7d17245795bb.ctex"
+path="res://.godot/imported/stoot_barfield_pullstring_doll.png-445ed94316da82ce7e11d496ea493356.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/stoot_barfield_pullstring_doll.png"
-dest_files=["res://.godot/imported/stoot_barfield_pullstring_doll.png-de11d19b491ee494965b7d17245795bb.ctex"]
+source_file="res://Assets/glitch/stoot_barfield_pullstring_doll.png"
+dest_files=["res://.godot/imported/stoot_barfield_pullstring_doll.png-445ed94316da82ce7e11d496ea493356.ctex"]
 
 [params]
 

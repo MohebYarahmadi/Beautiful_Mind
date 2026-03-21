@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://g7rawtqf5vx4"
-path="res://.godot/imported/npc_jabba1.png-3f304101beaa18c447149d367c5035e9.ctex"
+path="res://.godot/imported/npc_jabba1.png-3aae26e1f952483d558dd6b89d6fa346.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/npc_jabba1.png"
-dest_files=["res://.godot/imported/npc_jabba1.png-3f304101beaa18c447149d367c5035e9.ctex"]
+source_file="res://Assets/glitch/npc_jabba1.png"
+dest_files=["res://.godot/imported/npc_jabba1.png-3aae26e1f952483d558dd6b89d6fa346.ctex"]
 
 [params]
 

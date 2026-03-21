@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b5j4dmjw2nqge"
-path="res://.godot/imported/smelter.png-eb63bbd99dcc74ee6b104826c0637fca.ctex"
+path="res://.godot/imported/smelter.png-c32b12ab362ee50e51d5ef6dece7f71a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/smelter.png"
-dest_files=["res://.godot/imported/smelter.png-eb63bbd99dcc74ee6b104826c0637fca.ctex"]
+source_file="res://Assets/glitch/smelter.png"
+dest_files=["res://.godot/imported/smelter.png-c32b12ab362ee50e51d5ef6dece7f71a.ctex"]
 
 [params]
 

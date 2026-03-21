@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cq2sfb1x2wj20"
-path="res://.godot/imported/metalmaker.png-08e183a826241243e40c1e1301b489b1.ctex"
+path="res://.godot/imported/metalmaker.png-ca75aa15a63de1c997d5e25f9810bd68.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/metalmaker.png"
-dest_files=["res://.godot/imported/metalmaker.png-08e183a826241243e40c1e1301b489b1.ctex"]
+source_file="res://Assets/glitch/metalmaker.png"
+dest_files=["res://.godot/imported/metalmaker.png-ca75aa15a63de1c997d5e25f9810bd68.ctex"]
 
 [params]
 

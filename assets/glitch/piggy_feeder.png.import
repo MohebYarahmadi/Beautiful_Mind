@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://blxrvcaeyh628"
-path="res://.godot/imported/piggy_feeder.png-8d2b7103332acf31fbecb1aa9ba2960f.ctex"
+path="res://.godot/imported/piggy_feeder.png-7936667a695e6cd3629510b5190d0dbe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/piggy_feeder.png"
-dest_files=["res://.godot/imported/piggy_feeder.png-8d2b7103332acf31fbecb1aa9ba2960f.ctex"]
+source_file="res://Assets/glitch/piggy_feeder.png"
+dest_files=["res://.godot/imported/piggy_feeder.png-7936667a695e6cd3629510b5190d0dbe.ctex"]
 
 [params]
 

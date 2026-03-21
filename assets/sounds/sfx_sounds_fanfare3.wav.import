@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://dhqucltpbi4np"
-path="res://.godot/imported/sfx_sounds_fanfare3.wav-d18cf8f3da22291e3ade888932408dc1.sample"
+path="res://.godot/imported/sfx_sounds_fanfare3.wav-cbb9c6b11c2c331c3261e1e124cd6cd7.sample"
 
 [deps]
 
-source_file="res://assets/sounds/sfx_sounds_fanfare3.wav"
-dest_files=["res://.godot/imported/sfx_sounds_fanfare3.wav-d18cf8f3da22291e3ade888932408dc1.sample"]
+source_file="res://Assets/sounds/sfx_sounds_fanfare3.wav"
+dest_files=["res://.godot/imported/sfx_sounds_fanfare3.wav-cbb9c6b11c2c331c3261e1e124cd6cd7.sample"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d0eym0tkc43rb"
-path="res://.godot/imported/blockmaker_chassis.png-0a26842a2812c736398e1da31e124fa0.ctex"
+path="res://.godot/imported/blockmaker_chassis.png-cd3c60e4c23be9e3601ae68d4e8aed48.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/blockmaker_chassis.png"
-dest_files=["res://.godot/imported/blockmaker_chassis.png-0a26842a2812c736398e1da31e124fa0.ctex"]
+source_file="res://Assets/glitch/blockmaker_chassis.png"
+dest_files=["res://.godot/imported/blockmaker_chassis.png-cd3c60e4c23be9e3601ae68d4e8aed48.ctex"]
 
 [params]
 

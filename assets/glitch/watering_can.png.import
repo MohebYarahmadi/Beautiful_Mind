@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ch62sk5xg7k2v"
-path="res://.godot/imported/watering_can.png-784b0f43f5dffc42ab50ba4a2426e2f7.ctex"
+path="res://.godot/imported/watering_can.png-c1b191bee8ba0cd2301571a35881dbb9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/watering_can.png"
-dest_files=["res://.godot/imported/watering_can.png-784b0f43f5dffc42ab50ba4a2426e2f7.ctex"]
+source_file="res://Assets/glitch/watering_can.png"
+dest_files=["res://.godot/imported/watering_can.png-c1b191bee8ba0cd2301571a35881dbb9.ctex"]
 
 [params]
 

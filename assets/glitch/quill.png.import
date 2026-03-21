@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cdpgeisdrghct"
-path="res://.godot/imported/quill.png-e9553a718543a5f0952d60b59ca06ff9.ctex"
+path="res://.godot/imported/quill.png-d2a93d4f2c11d89f2404146cbd03f566.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/quill.png"
-dest_files=["res://.godot/imported/quill.png-e9553a718543a5f0952d60b59ca06ff9.ctex"]
+source_file="res://Assets/glitch/quill.png"
+dest_files=["res://.godot/imported/quill.png-d2a93d4f2c11d89f2404146cbd03f566.ctex"]
 
 [params]
 

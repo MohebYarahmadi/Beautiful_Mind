@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d0s1iq8ts3w2o"
-path="res://.godot/imported/cocktail_shaker.png-9ae058e8bf9e0b6fb81046884815206b.ctex"
+path="res://.godot/imported/cocktail_shaker.png-f800f25ab3b00d6f581c8661077698c5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/cocktail_shaker.png"
-dest_files=["res://.godot/imported/cocktail_shaker.png-9ae058e8bf9e0b6fb81046884815206b.ctex"]
+source_file="res://Assets/glitch/cocktail_shaker.png"
+dest_files=["res://.godot/imported/cocktail_shaker.png-f800f25ab3b00d6f581c8661077698c5.ctex"]
 
 [params]
 

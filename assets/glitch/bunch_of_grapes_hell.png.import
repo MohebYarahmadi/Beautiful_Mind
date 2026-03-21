@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bgbwn7x8amcha"
-path="res://.godot/imported/bunch_of_grapes_hell.png-3ce7a7803afa464f5d49ca5d39d2b491.ctex"
+path="res://.godot/imported/bunch_of_grapes_hell.png-75a0cbf6d7328e8b3114e8ae47273e46.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/bunch_of_grapes_hell.png"
-dest_files=["res://.godot/imported/bunch_of_grapes_hell.png-3ce7a7803afa464f5d49ca5d39d2b491.ctex"]
+source_file="res://Assets/glitch/bunch_of_grapes_hell.png"
+dest_files=["res://.godot/imported/bunch_of_grapes_hell.png-75a0cbf6d7328e8b3114e8ae47273e46.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4jmdlbje2pbc"
-path="res://.godot/imported/bag_moving_box.png-3cad60cd024bd58b3eeb2876ed148862.ctex"
+path="res://.godot/imported/bag_moving_box.png-2ce69e2b1c82a4afca225ce0a0af236a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/bag_moving_box.png"
-dest_files=["res://.godot/imported/bag_moving_box.png-3cad60cd024bd58b3eeb2876ed148862.ctex"]
+source_file="res://Assets/glitch/bag_moving_box.png"
+dest_files=["res://.godot/imported/bag_moving_box.png-2ce69e2b1c82a4afca225ce0a0af236a.ctex"]
 
 [params]
 

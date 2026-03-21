@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ccithddhcmxqj"
-path="res://.godot/imported/rock_metal_2.png-45e7add386da81537a98fe3881f6e75b.ctex"
+path="res://.godot/imported/rock_metal_2.png-7a17fd8dafb8ef98db445b1136000a05.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/rock_metal_2.png"
-dest_files=["res://.godot/imported/rock_metal_2.png-45e7add386da81537a98fe3881f6e75b.ctex"]
+source_file="res://Assets/glitch/rock_metal_2.png"
+dest_files=["res://.godot/imported/rock_metal_2.png-7a17fd8dafb8ef98db445b1136000a05.ctex"]
 
 [params]
 

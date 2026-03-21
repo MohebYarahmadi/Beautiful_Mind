@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cc38wabdvep4s"
-path="res://.godot/imported/cauldron.png-ae4e0a1ec4d57b3d7411c3437db67678.ctex"
+path="res://.godot/imported/cauldron.png-50fe83e31fd6c4b9ec5528bfe6a605f7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/cauldron.png"
-dest_files=["res://.godot/imported/cauldron.png-ae4e0a1ec4d57b3d7411c3437db67678.ctex"]
+source_file="res://Assets/glitch/cauldron.png"
+dest_files=["res://.godot/imported/cauldron.png-50fe83e31fd6c4b9ec5528bfe6a605f7.ctex"]
 
 [params]
 

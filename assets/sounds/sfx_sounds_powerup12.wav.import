@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://be16v5gv630lp"
-path="res://.godot/imported/sfx_sounds_powerup12.wav-598d3c374e5ca41b342db84f1f33acf0.sample"
+path="res://.godot/imported/sfx_sounds_powerup12.wav-227355e0b78c7ae8169a2ad7fa2df2b8.sample"
 
 [deps]
 
-source_file="res://assets/sounds/sfx_sounds_powerup12.wav"
-dest_files=["res://.godot/imported/sfx_sounds_powerup12.wav-598d3c374e5ca41b342db84f1f33acf0.sample"]
+source_file="res://Assets/sounds/sfx_sounds_powerup12.wav"
+dest_files=["res://.godot/imported/sfx_sounds_powerup12.wav-227355e0b78c7ae8169a2ad7fa2df2b8.sample"]
 
 [params]
 

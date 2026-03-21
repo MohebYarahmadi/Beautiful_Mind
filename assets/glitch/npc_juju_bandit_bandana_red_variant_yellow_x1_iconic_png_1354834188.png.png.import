@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bqrw51rp6qsyr"
-path="res://.godot/imported/npc_juju_bandit_bandana_red_variant_yellow_x1_iconic_png_1354834188.png.png-9ff8e4e927a089a038ab86d5de4b0d7e.ctex"
+path="res://.godot/imported/npc_juju_bandit_bandana_red_variant_yellow_x1_iconic_png_1354834188.png.png-4d95fdccccad345308a73660457f4ba7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/npc_juju_bandit_bandana_red_variant_yellow_x1_iconic_png_1354834188.png.png"
-dest_files=["res://.godot/imported/npc_juju_bandit_bandana_red_variant_yellow_x1_iconic_png_1354834188.png.png-9ff8e4e927a089a038ab86d5de4b0d7e.ctex"]
+source_file="res://Assets/glitch/npc_juju_bandit_bandana_red_variant_yellow_x1_iconic_png_1354834188.png.png"
+dest_files=["res://.godot/imported/npc_juju_bandit_bandana_red_variant_yellow_x1_iconic_png_1354834188.png.png-4d95fdccccad345308a73660457f4ba7.ctex"]
 
 [params]
 

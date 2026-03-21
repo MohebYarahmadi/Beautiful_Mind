@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bu5nm17e61u4w"
-path="res://.godot/imported/npc_deimaginator.png-6604582b4a12702f652f4a5b82e01d32.ctex"
+path="res://.godot/imported/npc_deimaginator.png-f9f5e3887cde5a1b54065e09c5d1c943.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/npc_deimaginator.png"
-dest_files=["res://.godot/imported/npc_deimaginator.png-6604582b4a12702f652f4a5b82e01d32.ctex"]
+source_file="res://Assets/glitch/npc_deimaginator.png"
+dest_files=["res://.godot/imported/npc_deimaginator.png-f9f5e3887cde5a1b54065e09c5d1c943.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dpjl44dbesa81"
-path="res://.godot/imported/smoothie.png-99702b5091cebcb84456fb6a63e87b27.ctex"
+path="res://.godot/imported/smoothie.png-7de0d3317c783bcf3a1fc6094bfaacb8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/smoothie.png"
-dest_files=["res://.godot/imported/smoothie.png-99702b5091cebcb84456fb6a63e87b27.ctex"]
+source_file="res://Assets/glitch/smoothie.png"
+dest_files=["res://.godot/imported/smoothie.png-7de0d3317c783bcf3a1fc6094bfaacb8.ctex"]
 
 [params]
 

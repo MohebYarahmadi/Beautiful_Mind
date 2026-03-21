@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bktn238ia1ex1"
-path="res://.godot/imported/party_atm.png-67ee7efe788629d377f0232403170b12.ctex"
+path="res://.godot/imported/party_atm.png-51e7fae912132b4da011b15458a86c50.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/party_atm.png"
-dest_files=["res://.godot/imported/party_atm.png-67ee7efe788629d377f0232403170b12.ctex"]
+source_file="res://Assets/glitch/party_atm.png"
+dest_files=["res://.godot/imported/party_atm.png-51e7fae912132b4da011b15458a86c50.ctex"]
 
 [params]
 

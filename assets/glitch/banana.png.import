@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dm1r6amwwt5oq"
-path="res://.godot/imported/banana.png-b86aaf69d6538f438b89ce54bd4083a8.ctex"
+path="res://.godot/imported/banana.png-ed7def09742e7f64c4820ce9caccacc5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/banana.png"
-dest_files=["res://.godot/imported/banana.png-b86aaf69d6538f438b89ce54bd4083a8.ctex"]
+source_file="res://Assets/glitch/banana.png"
+dest_files=["res://.godot/imported/banana.png-ed7def09742e7f64c4820ce9caccacc5.ctex"]
 
 [params]
 

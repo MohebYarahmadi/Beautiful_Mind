@@ -3,12 +3,12 @@
 importer="mp3"
 type="AudioStreamMP3"
 uid="uid://dmx785f7icyxn"
-path="res://.godot/imported/bgm_action_3.mp3-bf3ae94047a78b2c71bf0ec117e540b3.mp3str"
+path="res://.godot/imported/bgm_action_3.mp3-22ed43f5f3463b1d1f62c7983a4bd079.mp3str"
 
 [deps]
 
-source_file="res://assets/sounds/bgm_action_3.mp3"
-dest_files=["res://.godot/imported/bgm_action_3.mp3-bf3ae94047a78b2c71bf0ec117e540b3.mp3str"]
+source_file="res://Assets/sounds/bgm_action_3.mp3"
+dest_files=["res://.godot/imported/bgm_action_3.mp3-22ed43f5f3463b1d1f62c7983a4bd079.mp3str"]
 
 [params]
 

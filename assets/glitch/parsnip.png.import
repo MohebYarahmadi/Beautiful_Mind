@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ooui3bpr32p8"
-path="res://.godot/imported/parsnip.png-6fceb836c154265222952ca0f18dc504.ctex"
+path="res://.godot/imported/parsnip.png-0c11fb73075e142cb17b1e64ced6aacf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/parsnip.png"
-dest_files=["res://.godot/imported/parsnip.png-6fceb836c154265222952ca0f18dc504.ctex"]
+source_file="res://Assets/glitch/parsnip.png"
+dest_files=["res://.godot/imported/parsnip.png-0c11fb73075e142cb17b1e64ced6aacf.ctex"]
 
 [params]
 

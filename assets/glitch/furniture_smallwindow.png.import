@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cdgccagjq4hvv"
-path="res://.godot/imported/furniture_smallwindow.png-a74091ea134442673f705131cd512fef.ctex"
+path="res://.godot/imported/furniture_smallwindow.png-0d323c07a800d9528842c8ad50a0d295.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/furniture_smallwindow.png"
-dest_files=["res://.godot/imported/furniture_smallwindow.png-a74091ea134442673f705131cd512fef.ctex"]
+source_file="res://Assets/glitch/furniture_smallwindow.png"
+dest_files=["res://.godot/imported/furniture_smallwindow.png-0d323c07a800d9528842c8ad50a0d295.ctex"]
 
 [params]
 

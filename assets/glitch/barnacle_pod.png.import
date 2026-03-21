@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ctos6lv6wh8uj"
-path="res://.godot/imported/barnacle_pod.png-15c92d7a916e4e3d0904f35e7b716606.ctex"
+path="res://.godot/imported/barnacle_pod.png-9049d460cefac9f7f631c34e5924719c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/glitch/barnacle_pod.png"
-dest_files=["res://.godot/imported/barnacle_pod.png-15c92d7a916e4e3d0904f35e7b716606.ctex"]
+source_file="res://Assets/glitch/barnacle_pod.png"
+dest_files=["res://.godot/imported/barnacle_pod.png-9049d460cefac9f7f631c34e5924719c.ctex"]
 
 [params]
 
