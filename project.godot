@@ -15,6 +15,12 @@ config/tags=PackedStringArray("jumpstarter")
 config/features=PackedStringArray("4.5", "Mobile")
 config/icon="uid://dw04ghdmo7c5p"
 
+[autoload]
+
+SignalHub="*res://Globals/SignalHub.gd"
+SoundManager="*res://Globals/SoundManager.gd"
+ImageManager="*res://Globals/ImageManager.gd"
+
 [display]
 
 window/size/viewport_width=1024
