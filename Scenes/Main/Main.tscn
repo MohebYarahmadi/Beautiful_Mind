@@ -1,7 +1,8 @@
-[gd_scene load_steps=3 format=3 uid="uid://6cipv6jmnxd6"]
+[gd_scene load_steps=4 format=3 uid="uid://6cipv6jmnxd6"]
 
 [ext_resource type="LabelSettings" uid="uid://cju40uyd3x0p5" path="res://Resources/Main_Label_Green_84.tres" id="1_p8rbg"]
 [ext_resource type="PackedScene" uid="uid://dxv1h6utnmyio" path="res://Scenes/LevelBtn/LevelBtn.tscn" id="2_qtv3y"]
+[ext_resource type="PackedScene" uid="uid://clyv5wfb8fjpr" path="res://Scenes/FrontSprite/FrontSprite.tscn" id="3_cmk6n"]
 
 [node name="Main" type="Control"]
 layout_mode = 3
@@ -66,4 +67,21 @@ level_number = 6
 
 [node name="HBSprites" type="HBoxContainer" parent="VBoxContainer"]
 layout_mode = 2
+size_flags_horizontal = 4
 size_flags_vertical = 4
+theme_override_constants/separation = 42
+
+[node name="FrontSprite_1" parent="VBoxContainer/HBSprites" instance=ExtResource("3_cmk6n")]
+layout_mode = 2
+
+[node name="FrontSprite_2" parent="VBoxContainer/HBSprites" instance=ExtResource("3_cmk6n")]
+layout_mode = 2
+
+[node name="FrontSprite_3" parent="VBoxContainer/HBSprites" instance=ExtResource("3_cmk6n")]
+layout_mode = 2
+
+[node name="FrontSprite_4" parent="VBoxContainer/HBSprites" instance=ExtResource("3_cmk6n")]
+layout_mode = 2
+
+[node name="FrontSprite_5" parent="VBoxContainer/HBSprites" instance=ExtResource("3_cmk6n")]
+layout_mode = 2
