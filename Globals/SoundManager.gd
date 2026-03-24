@@ -7,7 +7,6 @@ const SOUND_SUCCESS: String = "success"
 const SOUND_GAME_OVER: String = "gameover"
 const SOUND_SELECT_TILE: String = "tile"
 const SOUND_SELECT_BUTTON: String = "button"
-const SOUND_LEVEL: String = "level"
 
 
 const SOUNDS: Dictionary[String, AudioStream] = {
@@ -17,7 +16,6 @@ const SOUNDS: Dictionary[String, AudioStream] = {
 	SOUND_GAME_OVER: preload("uid://be16v5gv630lp"),
 	SOUND_SELECT_TILE: preload("uid://cis18rvnmedar"),
 	SOUND_SELECT_BUTTON: preload("uid://iemxvydxgjy2"),
-	SOUND_LEVEL: preload("uid://cwxpd4q4nbo2l")
 }
 
 

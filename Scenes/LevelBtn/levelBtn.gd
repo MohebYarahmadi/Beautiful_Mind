@@ -16,4 +16,5 @@ func _ready() -> void:
 
 
 func _on_pressed() -> void:
-	sound.play()
+	SoundManager.play_button_click(sound)
+	SignalHub.emit_on_level_selected(level_number)

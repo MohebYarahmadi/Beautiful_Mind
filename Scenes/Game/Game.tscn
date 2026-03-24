@@ -1,6 +1,7 @@
-[gd_scene load_steps=5 format=3 uid="uid://eq2ebi8l7ufg"]
+[gd_scene load_steps=6 format=3 uid="uid://eq2ebi8l7ufg"]
 
 [ext_resource type="Texture2D" uid="uid://cn8jnt7p16ejj" path="res://Assets/frames/hidden_frame_blank.png" id="1_ln2h6"]
+[ext_resource type="Script" uid="uid://boxxrc6luf0jf" path="res://Scenes/Game/game.gd" id="1_y3kpf"]
 [ext_resource type="LabelSettings" uid="uid://b50o2yle1fsw4" path="res://Resources/WhiteLabel_24.tres" id="2_3k6gv"]
 [ext_resource type="Texture2D" uid="uid://dlmb8y8gfn2q6" path="res://Assets/ui/blue_button00.png" id="2_y3kpf"]
 [ext_resource type="Texture2D" uid="uid://ci4h6qimbhus3" path="res://Assets/ui/green_button00.png" id="3_3k6gv"]
@@ -12,6 +13,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_y3kpf")
 
 [node name="HBMain" type="HBoxContainer" parent="."]
 layout_mode = 1
@@ -132,3 +134,5 @@ grow_vertical = 2
 text = "Exit"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[connection signal="pressed" from="HBMain/MC/VBoxContainer/ExitBtn" to="." method="_on_exit_btn_pressed"]
