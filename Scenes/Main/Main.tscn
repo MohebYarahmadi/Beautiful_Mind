@@ -1,10 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://6cipv6jmnxd6"]
 
-[ext_resource type="FontFile" uid="uid://dvngb8hfw20an" path="res://Assets/fonts/LuckiestGuy-Regular.ttf" id="1_p8rbg"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_qtv3y"]
-font = ExtResource("1_p8rbg")
-font_size = 32
+[ext_resource type="LabelSettings" uid="uid://cju40uyd3x0p5" path="res://Resources/Main_Label_Green_84.tres" id="1_p8rbg"]
+[ext_resource type="PackedScene" uid="uid://dxv1h6utnmyio" path="res://Scenes/LevelBtn/LevelBtn.tscn" id="2_qtv3y"]
 
 [node name="Main" type="Control"]
 layout_mode = 3
@@ -34,13 +31,38 @@ grow_vertical = 2
 [node name="Label" type="Label" parent="VBoxContainer"]
 layout_mode = 2
 text = "Beautiful Mind"
-label_settings = SubResource("LabelSettings_qtv3y")
+label_settings = ExtResource("1_p8rbg")
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="HBLevelButtons" type="HBoxContainer" parent="VBoxContainer"]
 layout_mode = 2
+size_flags_horizontal = 4
 size_flags_vertical = 4
+theme_override_constants/separation = 12
+
+[node name="LevelBtn_1" parent="VBoxContainer/HBLevelButtons" instance=ExtResource("2_qtv3y")]
+layout_mode = 2
+
+[node name="LevelBtn_2" parent="VBoxContainer/HBLevelButtons" instance=ExtResource("2_qtv3y")]
+layout_mode = 2
+level_number = 2
+
+[node name="LevelBtn_3" parent="VBoxContainer/HBLevelButtons" instance=ExtResource("2_qtv3y")]
+layout_mode = 2
+level_number = 3
+
+[node name="LevelBtn_4" parent="VBoxContainer/HBLevelButtons" instance=ExtResource("2_qtv3y")]
+layout_mode = 2
+level_number = 4
+
+[node name="LevelBtn_5" parent="VBoxContainer/HBLevelButtons" instance=ExtResource("2_qtv3y")]
+layout_mode = 2
+level_number = 5
+
+[node name="LevelBtn_6" parent="VBoxContainer/HBLevelButtons" instance=ExtResource("2_qtv3y")]
+layout_mode = 2
+level_number = 6
 
 [node name="HBSprites" type="HBoxContainer" parent="VBoxContainer"]
 layout_mode = 2
