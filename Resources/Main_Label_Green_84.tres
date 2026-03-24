@@ -5,4 +5,8 @@
 [resource]
 font = ExtResource("1_usbjk")
 font_size = 84
-font_color = Color(0.41280335, 0.59, 0.2773, 1)
+font_color = Color(0.57452506, 0.7915617, 0.41510496, 1)
+outline_size = 5
+outline_color = Color(0.22518173, 0.28983095, 0.18487763, 1)
+shadow_size = 10
+shadow_color = Color(0.095875524, 0.13130417, 0.0737363, 1)
