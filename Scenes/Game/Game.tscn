@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3 uid="uid://eq2ebi8l7ufg"]
 
-[ext_resource type="Texture2D" uid="uid://cn8jnt7p16ejj" path="res://Assets/frames/hidden_frame_blank.png" id="1_ln2h6"]
 [ext_resource type="Script" uid="uid://boxxrc6luf0jf" path="res://Scenes/Game/game.gd" id="1_y3kpf"]
+[ext_resource type="PackedScene" uid="uid://jsvw71d0m5dl" path="res://Scenes/MemoryTile/MemoryTile.tscn" id="2_1q8bt"]
 [ext_resource type="LabelSettings" uid="uid://b50o2yle1fsw4" path="res://Resources/WhiteLabel_24.tres" id="2_3k6gv"]
 [ext_resource type="Texture2D" uid="uid://dlmb8y8gfn2q6" path="res://Assets/ui/blue_button00.png" id="2_y3kpf"]
 [ext_resource type="Texture2D" uid="uid://ci4h6qimbhus3" path="res://Assets/ui/green_button00.png" id="3_3k6gv"]
@@ -27,47 +27,18 @@ grow_vertical = 2
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 4
 columns = 6
 
-[node name="TextureRect_1" type="TextureRect" parent="HBMain/GridContainer"]
+[node name="MemoryTile_1" parent="HBMain/GridContainer" instance=ExtResource("2_1q8bt")]
 layout_mode = 2
-texture = ExtResource("1_ln2h6")
 
-[node name="TextureRect_2" type="TextureRect" parent="HBMain/GridContainer"]
+[node name="MemoryTile_2" parent="HBMain/GridContainer" instance=ExtResource("2_1q8bt")]
 layout_mode = 2
-texture = ExtResource("1_ln2h6")
 
-[node name="TextureRect_3" type="TextureRect" parent="HBMain/GridContainer"]
+[node name="MemoryTile_3" parent="HBMain/GridContainer" instance=ExtResource("2_1q8bt")]
 layout_mode = 2
-texture = ExtResource("1_ln2h6")
-
-[node name="TextureRect_4" type="TextureRect" parent="HBMain/GridContainer"]
-layout_mode = 2
-texture = ExtResource("1_ln2h6")
-
-[node name="TextureRect_5" type="TextureRect" parent="HBMain/GridContainer"]
-layout_mode = 2
-texture = ExtResource("1_ln2h6")
-
-[node name="TextureRect_6" type="TextureRect" parent="HBMain/GridContainer"]
-layout_mode = 2
-texture = ExtResource("1_ln2h6")
-
-[node name="TextureRect_7" type="TextureRect" parent="HBMain/GridContainer"]
-layout_mode = 2
-texture = ExtResource("1_ln2h6")
-
-[node name="TextureRect_8" type="TextureRect" parent="HBMain/GridContainer"]
-layout_mode = 2
-texture = ExtResource("1_ln2h6")
-
-[node name="TextureRect_9" type="TextureRect" parent="HBMain/GridContainer"]
-layout_mode = 2
-texture = ExtResource("1_ln2h6")
-
-[node name="TextureRect_10" type="TextureRect" parent="HBMain/GridContainer"]
-layout_mode = 2
-texture = ExtResource("1_ln2h6")
 
 [node name="MC" type="MarginContainer" parent="HBMain"]
 custom_minimum_size = Vector2(200, 0)

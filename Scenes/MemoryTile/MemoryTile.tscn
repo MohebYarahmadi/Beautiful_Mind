@@ -1,0 +1,50 @@
+[gd_scene load_steps=5 format=3 uid="uid://jsvw71d0m5dl"]
+
+[ext_resource type="Texture2D" uid="uid://cn8jnt7p16ejj" path="res://Assets/frames/hidden_frame_blank.png" id="1_dtpqw"]
+[ext_resource type="Texture2D" uid="uid://ktgqku21u1v0" path="res://Assets/frames/green_frame.png" id="2_4q7u0"]
+[ext_resource type="Script" uid="uid://70vcl58ar6ds" path="res://Scenes/MemoryTile/memoryTile.gd" id="2_o5k6v"]
+[ext_resource type="Texture2D" uid="uid://wr21vycybsgp" path="res://Assets/glitch/quest_req_icon_letterblock.png" id="3_4q7u0"]
+
+[node name="MemoryTile" type="TextureButton"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -42.0
+offset_top = -42.0
+offset_right = 42.0
+offset_bottom = 42.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(42, 42)
+texture_normal = ExtResource("1_dtpqw")
+script = ExtResource("2_o5k6v")
+
+[node name="FrameRect" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_4q7u0")
+
+[node name="ItemRect" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_4q7u0")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]
