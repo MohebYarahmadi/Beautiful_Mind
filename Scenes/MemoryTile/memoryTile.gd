@@ -1,5 +1,8 @@
 extends TextureButton
 
+
+class_name MemoryTile
+
 @onready var frame_rect: TextureRect = $FrameRect
 @onready var item_rect: TextureRect = $ItemRect
 
