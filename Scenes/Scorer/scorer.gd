@@ -22,6 +22,7 @@ func clear_new_game(target_pairs: int) -> void:
 	_target_pairs = target_pairs
 	_moves_made = 0
 	_pairs_made = 0
+	selection_enabled = true
 
 
 func tile_selected(tile: MemoryTile) -> void:
