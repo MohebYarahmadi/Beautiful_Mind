@@ -3,6 +3,7 @@ extends Node
 class_name Scorer
 
 @onready var sound: AudioStreamPlayer = $Sound
+@onready var reveal_timer: Timer = $RevealTimer
 
 static var selection_enabled: bool = true
 var _selections: Array[MemoryTile]
@@ -19,3 +20,18 @@ func tile_selected(tile: MemoryTile) -> void:
 	
 	_selections.append(tile)
 	SoundManager.play_tile_click(sound)
+	process_pair()
+
+
+func process_pair() -> void:
+	if _selections.size() != 2:
+		return
+	selection_enabled = false
+	reveal_timer.start()
+
+
+func _on_reveal_timer_timeout() -> void:
+	for s in _selections:
+		s.reveal(false)
+	_selections.clear()
+	selection_enabled = true

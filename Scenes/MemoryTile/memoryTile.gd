@@ -20,6 +20,15 @@ func reveal(r: bool) -> void:
 	frame_rect.visible = r
 	item_rect.visible = r
 
+
+func matches_other_tile(other: MemoryTile) -> bool:
+	return other != self and other.item_rect.texture == item_rect.texture
+
+
+func kill_on_success() -> void:
+	scale = Vector2.ZERO
+
+
 func _on_pressed() -> void:
 	if Scorer.selection_enabled == true:
 		reveal(true)
