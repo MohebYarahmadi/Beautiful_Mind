@@ -5,6 +5,8 @@ const MEMORY_TILE = preload("uid://jsvw71d0m5dl")
 @onready var tile_grid: GridContainer = $HBMain/TileGrid
 @onready var sound: AudioStreamPlayer = $Sound
 @onready var scorer: Scorer = $Scorer
+@onready var moves_value: Label = $HBMain/MC/VBoxContainer/HB_1/MovesValue
+@onready var pairs_value: Label = $HBMain/MC/VBoxContainer/HB_2/PairsValue
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -13,6 +15,13 @@ func _ready() -> void:
 
 func _enter_tree() -> void:
 	SignalHub.on_level_selected.connect(go_to_level)
+
+
+func _process(delta: float) -> void:
+	# Updating ui using _process is not a good practice, use signals instead
+	# it's just an example to learn how to do something like this
+	moves_value.text = scorer.get_moves_made_str()
+	pairs_value.text = scorer.get_pairs_made_str()
 
 
 func _on_exit_btn_pressed() -> void:
