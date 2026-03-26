@@ -1,9 +1,10 @@
-[gd_scene load_steps=5 format=3 uid="uid://eq2ebi8l7ufg"]
+[gd_scene load_steps=6 format=3 uid="uid://eq2ebi8l7ufg"]
 
 [ext_resource type="Script" uid="uid://boxxrc6luf0jf" path="res://Scenes/Game/game.gd" id="1_y3kpf"]
 [ext_resource type="LabelSettings" uid="uid://b50o2yle1fsw4" path="res://Resources/WhiteLabel_24.tres" id="2_3k6gv"]
 [ext_resource type="Texture2D" uid="uid://dlmb8y8gfn2q6" path="res://Assets/ui/blue_button00.png" id="2_y3kpf"]
 [ext_resource type="Texture2D" uid="uid://ci4h6qimbhus3" path="res://Assets/ui/green_button00.png" id="3_3k6gv"]
+[ext_resource type="PackedScene" uid="uid://gjmni1kv3uj5" path="res://Scenes/Scorer/Scorer.tscn" id="5_y3kpf"]
 
 [node name="Game" type="Control"]
 layout_mode = 3
@@ -95,5 +96,7 @@ grow_vertical = 2
 text = "Exit"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Scorer" parent="." instance=ExtResource("5_y3kpf")]
 
 [connection signal="pressed" from="HBMain/MC/VBoxContainer/ExitBtn" to="." method="_on_exit_btn_pressed"]

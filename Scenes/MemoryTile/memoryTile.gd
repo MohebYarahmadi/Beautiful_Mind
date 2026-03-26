@@ -21,4 +21,6 @@ func reveal(r: bool) -> void:
 	item_rect.visible = r
 
 func _on_pressed() -> void:
-	pass # Replace with function body.
+	if Scorer.selection_enabled == true:
+		reveal(true)
+		SignalHub.emit_on_tile_selected(self)
