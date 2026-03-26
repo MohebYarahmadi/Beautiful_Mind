@@ -3,6 +3,8 @@ extends Control
 
 const MEMORY_TILE = preload("uid://jsvw71d0m5dl")
 @onready var tile_grid: GridContainer = $HBMain/TileGrid
+@onready var sound: AudioStreamPlayer = $Sound
+@onready var scorer: Scorer = $Scorer
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -16,7 +18,7 @@ func _enter_tree() -> void:
 func _on_exit_btn_pressed() -> void:
 	for tile in tile_grid.get_children():
 		tile.queue_free()
-		
+	SoundManager.play_button_click(sound)
 	SignalHub.emit_on_game_exit_pressed()
 
 
@@ -32,6 +34,7 @@ func go_to_level(level_number: int) -> void:
 	tile_grid.columns = lds.get_num_cols()
 	for im in lds.get_selected_images():
 		add_memory_tile(im, fi)
+	scorer.clear_new_game(lds.get_target_pairs())
 		
 	
 	

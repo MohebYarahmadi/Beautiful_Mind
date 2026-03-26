@@ -7,12 +7,22 @@ class_name Scorer
 
 static var selection_enabled: bool = true
 var _selections: Array[MemoryTile]
-
+var _target_pairs: int = 0
+var _moves_made: int = 0
+var _pairs_made: int = 0
 
 
 func _enter_tree() -> void:
 	SignalHub.on_tile_selected.connect(tile_selected)
-	
+	SignalHub.on_game_exit_pressed.connect(game_exit)
+
+
+func clear_new_game(target_pairs: int) -> void:
+	_selections.clear()
+	_target_pairs = target_pairs
+	_moves_made = 0
+	_pairs_made = 0
+
 
 func tile_selected(tile: MemoryTile) -> void:
 	if tile in _selections:
@@ -29,13 +39,17 @@ func check_for_pair() -> void:
 		_selections[1].kill_on_success()
 		SoundManager.play_sound(sound, SoundManager.SOUND_SUCCESS)
 
+
 func process_pair() -> void:
 	if _selections.size() != 2:
 		return
 	selection_enabled = false
 	reveal_timer.start()
 	check_for_pair()
-		
+
+
+func game_exit() -> void:
+	reveal_timer.stop()
 
 
 func _on_reveal_timer_timeout() -> void:
