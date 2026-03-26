@@ -35,9 +35,11 @@ func tile_selected(tile: MemoryTile) -> void:
 
 
 func check_for_pair() -> void:
+	_moves_made += 1
 	if _selections[0].matches_other_tile(_selections[1]) == true:
 		_selections[0].kill_on_success()
 		_selections[1].kill_on_success()
+		_pairs_made += 1
 		SoundManager.play_sound(sound, SoundManager.SOUND_SUCCESS)
 
 
@@ -49,6 +51,14 @@ func process_pair() -> void:
 	check_for_pair()
 
 
+func check_game_over() -> void:
+	if _pairs_made == _target_pairs:
+		selection_enabled = false
+		SignalHub.emit_on_game_over()
+	else:
+		selection_enabled = true
+
+
 func game_exit() -> void:
 	reveal_timer.stop()
 
@@ -57,4 +67,4 @@ func _on_reveal_timer_timeout() -> void:
 	for s in _selections:
 		s.reveal(false)
 	_selections.clear()
-	selection_enabled = true
+	check_game_over()
