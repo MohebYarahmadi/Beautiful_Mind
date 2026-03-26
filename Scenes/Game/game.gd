@@ -17,7 +17,7 @@ func _enter_tree() -> void:
 	SignalHub.on_level_selected.connect(go_to_level)
 
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	# Updating ui using _process is not a good practice, use signals instead
 	# it's just an example to learn how to do something like this
 	moves_value.text = scorer.get_moves_made_str()
