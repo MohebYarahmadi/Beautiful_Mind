@@ -1,5 +1,8 @@
 extends Resource
 
+## Add files but exclude .import files.
+##
+## It is not specific to image files!
 class_name ImageFilesListResource
 
 @export var file_names: Array[String]

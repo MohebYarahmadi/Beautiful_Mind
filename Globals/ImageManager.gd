@@ -33,11 +33,14 @@ func _enter_tree() -> void:
 func get_random_item_image() -> Texture2D:
 	return _image_list.pick_random()
 
+
 func get_random_frame_image() -> Texture2D:
 	return FRAME_IMAGES.pick_random()
 
+
 func get_image(index: int) -> Texture2D:
 	return _image_list[index]
+
 
 func shuffle_images() -> void:
 	_image_list.shuffle()
